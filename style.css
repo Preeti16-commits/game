@@ -1,0 +1,167 @@
+*{
+    overflow: hidden;
+    font-family: "vb";
+}
+body{
+    height: 100vh;
+    background-image: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/872e38b1-f928-4b77-a4b1-e9da5282f5c7/dfu0crx-a06bacea-1256-4c65-a693-57a1a5ce20ab.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi84NzJlMzhiMS1mOTI4LTRiNzctYTRiMS1lOWRhNTI4MmY1YzcvZGZ1MGNyeC1hMDZiYWNlYS0xMjU2LTRjNjUtYTY5My01N2ExYTVjZTIwYWIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Ktk0dxagFj1JDXvGeZy7eZOgVZREX1cxwOrWcZcqrG0");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    word-wrap: break-word;
+}
+@font-face {
+    font-family: "vb";
+    src: url("./Vermin Vibes V.otf");
+}
+
+#forinput{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:50%;
+}
+#forbutton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#in1::placeholder,
+#in2::placeholder{
+    color:rgba(255, 0, 0, 0.4);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+}
+#in1, #in2{
+    text-align: center;
+    border: 1px solid rgb(166, 29, 29);
+    background: rgba(255, 0, 0, 0);
+    padding: 20px;
+    width: 20vw;
+    margin: 1%;
+    border-radius: 10px;
+    color:rgb(166, 29, 29);
+
+}
+#in1:hover,
+#in2:hover{
+    box-shadow: 0px 0px 9px rgba(255, 0, 0, 0.9);
+}
+#in1:focus,
+#in2:focus{
+    outline: none;
+    box-shadow: 0px 0px 9px rgba(255, 0, 0, 0.9);
+    background-color: rgba(255, 0, 0, 0);
+}
+.start{
+    position: relative;
+    border:none;
+    border-radius: 10px;
+    width:19%;
+    padding:15px 0px;
+    font-size:large;
+    color:red;
+    background-color:#2b0215;
+    box-shadow: 0px 0px 9px rgba(255, 0, 0, 0.9);
+    margin:20px;
+    transition: 0.6s;
+}
+.start:focus{
+    outline: none;
+}
+.start:hover{
+    transform: scale(0.95);
+    box-shadow: 0px 0px 10px rgba(255, 0, 0, 0.9);
+}
+#forheader{
+    color:rgba(255, 0, 0);
+    display: flex;
+    justify-content: center;
+}
+.outer{
+    height: 60%;
+    padding: 5%;
+    border: 1px solid rgb(95, 6, 6);
+    box-shadow: 0px 0px 20px rgba(255, 0, 0, 0.3);
+    border-radius: 30px;
+    margin: 5%;
+    backdrop-filter: blur(10px);
+    color: rgb(255, 0, 0);
+    overflow: auto;
+}
+.forplayer{
+    width: 20vw;
+    height: 10vh;
+    margin: 0px;
+    border: 1px solid red;
+
+}
+#forouter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    margin: 0px;
+    border: 1px solid red;
+    border-top-right-radius: 30px;
+    border-top-left-radius: 30px;
+}
+.forplayerandscore{
+    margin:auto;
+    padding: 0px;
+    height: 65vh;
+    width: 20vw;
+    border-radius: 20px;
+    overflow: auto;
+}
+.highlight{
+    color:white;
+}
+.font{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: larger;
+    cursor: pointer;
+}
+.forli{
+    width: 100%; 
+    padding:10px;
+    cursor: pointer; 
+    transition: 0.2s ease-in-out;
+}
+.selectedlist{
+    color:white;
+}
+.animation{
+    text-shadow: 0px 0px 2px rgb(255, 0, 0, 0.9);
+}
+.glowingsection{
+    text-shadow: 0px 0px 6px rgba(255, 0, 0, 0.5);
+    animation: fade 1.2s ease-in-out;
+}
+.loading{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1.5rem;
+    text-align: center;
+    text-shadow: 0px 0px 6px rgba(255, 0, 0, 0.8);
+    animation: fade 2s;
+}
+@keyframes fade {
+    from {
+        opacity: 0
+    }
+    to {
+        opacity: 1;
+    }
+}
+.end{
+    height: 88%;
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    padding: 30px;
+    overflow: auto;
+}
+.activeplayer{
+    text-shadow: 0px 0px 10px rgba(255, 0, 0, 0.9);
+    animation: fade 2s;
+}
